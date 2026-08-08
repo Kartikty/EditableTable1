@@ -9,10 +9,10 @@ if(!PUBLISHABLE_KEY){
   throw new Error('add your publishable key to env')
 }
 createRoot(document.getElementById('root')).render(
-  <ClerkProvider publishablekey = {PUBLISHABLE_KEY}>
-  <BrowserRouter>
-  <App />
-  </BrowserRouter>
+  <ClerkProvider publishableKey={PUBLISHABLE_KEY}>
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>
   </ClerkProvider>
     
 
